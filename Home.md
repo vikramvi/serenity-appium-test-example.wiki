@@ -1,4 +1,4 @@
-**TBD **
+**TBD**
 *  Start and stop appium server
 *  Find out attached devices 
 *  Create json files run time
@@ -10,4 +10,6 @@
 **Other Notes**
 * appium --nodeconfig nodes4.json -p 4723 --udid emulator-5554
 * appium --nodeconfig nodes3.json -p 4446 --udid 000007CF003ACABB
-
+* download jar file explicitly , how to handle this from pom.xml ?
+* appium server default port https://groups.google.com/forum/#!topic/appium-discuss/DsOLKxAGOR8
+* http://blog.zymr.com/configuring-appium-node-servers-with-selenium-grid
