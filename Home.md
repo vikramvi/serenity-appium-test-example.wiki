@@ -13,3 +13,4 @@
 * download jar file explicitly , how to handle this from pom.xml ?
 * appium server default port https://groups.google.com/forum/#!topic/appium-discuss/DsOLKxAGOR8
 * http://blog.zymr.com/configuring-appium-node-servers-with-selenium-grid
+* http://appium.readthedocs.io/en/stable/en/advanced-concepts/grid/
